@@ -1,0 +1,25 @@
+# віртуальне оточення
+.venv/
+
+# службові файли Python
+__pycache__/
+.pytest_cache/
+
+# базу створює prepare.py – у репозиторій не кладемо
+*.db
+
+# секрети
+.env
+.streamlit/secrets.toml
+
+# ДЗ9 і робочі матеріали – окремо (ДЗ9 лежить у репозиторії курсу)
+ml/
+
+# модель створює train_model.py
+model/
+
+# дані Kaggle – завантажити за посиланням з README
+data/*.csv
+
+# залишок збереженої вебсторінки
+screen_stats_files/

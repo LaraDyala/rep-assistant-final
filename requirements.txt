@@ -1,0 +1,6 @@
+pandas
+fastapi[standard]
+streamlit
+requests
+pytest
+scikit-learn
